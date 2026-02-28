@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vertex Creative | Bold Digital Experiences</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <div class="logo">
+              <a href="#hero">
+                <h1>Vertex <span>Creative</span></h1>
+              </a>
+            </div>
+
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#calculator">Estimator</a></li>
+                    <li><a href="#contest">Contest</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="modeToggle" aria-label="Toggle Dark Mode">
+                🌙
+            </button>
+
+        </div>
+    </header>
+
+
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+
+            <div class="hero-text">
+                <h2>We Design Bold Digital Experiences.</h2>
+                <p>
+                    Strategic branding, websites, and UX solutions crafted to elevate modern businesses.
+                </p>
+
+                
+                <a href="#services" class="btn-primary">Explore Our Services</a>
+            </div>
+
+            <div class="hero-graphic">
+                
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container about-container">
+
+            <div class="about-text">
+                <h2>About Vertex Creative</h2>
+                <p>
+                    Vertex Creative is a boutique digital agency focused on building bold, strategic experiences for modern brands.
+                </p>
+                <p>
+                    We combine creativity with research-driven design to craft branding systems, websites, and digital strategies that resonate with audiences and drive measurable growth.
+                </p>
+
+            </div>
+
+            <div class="about-values">
+                <div class="value-card">
+                    <h3>Strategy First</h3>
+                    <p>Every project begins with thoughtful research and intentional planning.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>Design With Purpose</h3>
+                    <p>We create expressive visuals that remain functional and user-focused.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>User-Centered Thinking</h3>
+                    <p>Every decision is guided by real behavior and experience insights.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="services" class="services-section">
+        <div class="container">
+
+            <h2>Our Services</h2>
+
+            <div class="service-buttons">
+                <button class="service-btn" data-service="branding">Branding</button>
+                <button class="service-btn" data-service="web">Web Design</button>
+                <button class="service-btn" data-service="ux">UX Audit</button>
+                <button class="service-btn" data-service="social">Social Strategy</button>
+            </div>
+
+            <div id="serviceDisplay" class="service-display">
+                
+            </div>
+
+        </div>
+    </section>
+
+<section id="calculator" class="calculator-section">
+    <div class="container">
+        <h2>Project Cost Estimator</h2>
+        <p>Select your options to receive an instant estimate.</p>
+
+        <div class="calculator-form">
+
+            <label for="websiteType">Website Type</label>
+            <select id="websiteType">
+                <option value="0">Select an option</option>
+                <option value="1500">Landing Page ($1,500)</option>
+                <option value="3000">Business Website ($3,000)</option>
+                <option value="5000">E-commerce Site ($5,000)</option>
+            </select>
+
+            <label for="branding">Branding Package</label>
+            <select id="branding">
+                <option value="0">Select an option</option>
+                <option value="800">Logo Design ($800)</option>
+                <option value="1500">Full Brand Identity ($1,500)</option>
+            </select>
+
+            <label>Add-ons</label>
+            <div class="addon-options">
+                <label>
+                    <input type="checkbox" value="500" class="addon">
+                    SEO Optimization (+$500)
+                </label>
+                <label>
+                    <input type="checkbox" value="700" class="addon">
+                    Content Creation (+$700)
+                </label>
+            </div>
+
+            <button id="calculateBtn" class="btn-primary">Calculate Total</button>
+
+            <div id="totalCost"></div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contest" class="contest-section">
+        <div class="container">
+
+            <h2>The Vertex Creative Challenge</h2>
+            <p>
+                Guess a number between 1 and 10 for a chance to win 10% off your first project.
+            </p>
+
+            <div class="contest-controls">
+                <input type="number" id="userGuess" min="1" max="10" placeholder="Enter a number 1–10">
+                <button id="guessBtn" class="btn-primary">Try Your Luck</button>
+            </div>
+
+            <div id="gameResult">
+              
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact-section">
+        <div class="container contact-container">
+
+            <div class="contact-text">
+                <h2>Contact Vertex Creative</h2>
+                <p>
+                    Ready to start your next project? Let’s build something bold together.
+                </p>
+
+            </div>
+
+            <form id="contactForm" novalidate>
+
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" required>
+                <span class="error" id="nameError"></span>
+
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone">
+                <span class="error" id="phoneError"></span>
+
+                <label for="email">Email Address</label>
+                <input type="text" id="email" name="email">
+                <span class="error" id="emailError"></span>
+
+                <label for="comments">Project Details *</label>
+                <textarea id="comments" name="comments" required></textarea>
+                <span class="error" id="commentsError"></span>
+
+                <fieldset>
+                    <legend>Preferred Contact Method *</legend>
+
+                    <label>
+                        <input type="radio" name="contactMethod" value="phone">
+                        Phone
+                    </label>
+
+                    <label>
+                        <input type="radio" name="contactMethod" value="email">
+                        Email
+                    </label>
+
+                    <span class="error" id="contactMethodError"></span>
+                </fieldset>
+
+                <button type="submit" class="btn-primary">Submit</button>
+
+                <div id="formSuccess">
+                   
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+
+            <div class="footer-left">
+                <h3>Vertex Creative</h3>
+                <p>Design with intention. Build with impact.</p>
+
+            </div>
+
+            <div class="footer-right">
+                <p>&copy; 2026 Vertex Creative. All rights reserved.</p>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
